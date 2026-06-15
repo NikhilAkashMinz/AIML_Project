@@ -1,0 +1,45 @@
+How To Run.
+
+
+1. Extract the project folder.
+
+2. Open terminal inside the backend folder.
+
+3. Install required packages:
+
+pip install -r requirements.txt
+
+4. Run Flask Backend:
+
+python app.py
+
+Backend will start at:
+
+http://localhost:5000
+
+5. Open another terminal inside React project folder.
+
+6. Install frontend dependencies:
+
+npm install
+
+7. Install Axios if not already installed:
+
+npm install axios
+
+8. Start React Application:
+
+npm start
+
+Frontend will start at:
+
+http://localhost:3000
+
+9. Enter a State Name in the search box.
+
+10. Click Analyze to view:
+
+* Literacy Rate
+* AI Prediction
+* Recommendations
+* Educational Insights
